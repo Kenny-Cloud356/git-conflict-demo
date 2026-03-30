@@ -1,3 +1,2 @@
-Initial content -Line 1
-Initial content -Line 2
-Initial content _ Line 3
+Master branch change - 2 modified differently
+Master branch change -Line 4 added with different content
